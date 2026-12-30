@@ -1,25 +1,49 @@
 # Hi, I'm Safa Jelassi
 
-Software Engineering student at **ESPRIT** (Tunisia), focused on backend development, DevOps and network monitoring. I enjoy building clean, well-tested applications and automating how they are delivered.
+**Software Engineering Student @ ESPRIT** | Full-Stack Developer (Spring Boot & Angular) | DevOps Enthusiast
+
+I build clean, well-tested web applications, from REST APIs and microservices to Angular front ends, and automate how they are delivered with CI/CD pipelines. I also have hands-on experience in network monitoring, XR prototyping and machine learning.
 
 ## Tech stack
-- **Backend:** Java, Spring Boot, JPA/Hibernate, REST APIs, microservices (Eureka, OpenFeign, RabbitMQ)
-- **DevOps:** Git, Docker, Docker Hub, Jenkins CI/CD, SonarQube, JaCoCo, Vagrant, Kubernetes
-- **Monitoring:** Zabbix network supervision (internship at STB Bank, 2026)
-- **Frontend:** Angular, PHP/Symfony
-- **Other:** Unity XR, Machine Learning (Q-Learning, Gymnasium), UX & Design Thinking, Figma
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-=for-the-badge&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-=for-the-badge&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-=for-the-badge&logo=php&logoColor=white) ![C#](https://img.shields.io/badge/C#-=for-the-badge&logo=dotnet&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-=for-the-badge&logo=css3&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-=for-the-badge&logo=mysql&logoColor=white)
+
+**Frameworks & libraries**
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-=for-the-badge&logo=springboot&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-=for-the-badge&logo=angular&logoColor=white) ![Symfony](https://img.shields.io/badge/Symfony-=for-the-badge&logo=symfony&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-=for-the-badge&logo=hibernate&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-=for-the-badge&logo=rabbitmq&logoColor=white)
+
+**DevOps, cloud & monitoring**
+
+![Docker](https://img.shields.io/badge/Docker-=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-=for-the-badge&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-=for-the-badge&logo=jenkins&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-=for-the-badge&logo=sonarqube&logoColor=white) ![Vagrant](https://img.shields.io/badge/Vagrant-=for-the-badge&logo=vagrant&logoColor=white) ![Git](https://img.shields.io/badge/Git-=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-=for-the-badge&logo=github&logoColor=white) ![Zabbix](https://img.shields.io/badge/Zabbix-=for-the-badge&logo=zabbix&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-=for-the-badge&logo=linux&logoColor=white)
+
+**Databases & tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-=for-the-badge&logo=mysql&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-=for-the-badge&logo=postman&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-=for-the-badge&logo=unity&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-=for-the-badge&logo=figma&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-=for-the-badge&logo=jupyter&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-=for-the-badge&logo=intellijidea&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+## Core skills
+- **Backend:** RESTful API design, Spring Boot, Spring Data JPA, JPQL, AOP, DTO mapping, microservices (Eureka, OpenFeign, API Gateway, RabbitMQ)
+- **Frontend:** Angular (components, services, routing, reactive forms), TypeScript, responsive HTML/CSS
+- **DevOps:** CI/CD with Jenkins, containerization with Docker, Kubernetes basics, code quality with SonarQube, test coverage with JUnit & JaCoCo
+- **Networking & monitoring:** Zabbix network supervision, system administration (internship at STB Bank, 2026)
+- **AI / Data:** Reinforcement learning (Q-Learning), Python, Jupyter, data analysis
+- **Design & methods:** UX/UI with Figma, Design Thinking, Agile/Scrum, project management (PMBOK)
 
 ## Featured projects
 | Project | Description | Stack |
 |---|---|---|
-| [DevOps-AppGestionDesProjets](https://github.com/Safa2025/DevOps-AppGestionDesProjets) | Project management app with a full CI/CD pipeline | Java, Spring Boot, Jenkins, Docker |
+| [DevOps-AppGestionDesProjets](https://github.com/Safa2025/DevOps-AppGestionDesProjets) | Project management app with a full CI/CD pipeline | Spring Boot, Jenkins, Docker |
 | [timesheet](https://github.com/Safa2025/timesheet) | DevOps lab: build, quality checks and deployment | Java, Jenkins, SonarQube |
-| [autoloc](https://github.com/Safa2025/autoloc) | Car rental case study: JPA, JPQL, AOP, DTOs, test coverage | Java, Spring Boot, JaCoCo |
+| [autoloc](https://github.com/Safa2025/autoloc) | Car rental case study: JPA, JPQL, AOP, DTOs, test coverage | Spring Boot, JaCoCo |
 | [MachineLearing-Mountaincar-Qlearning](https://github.com/Safa2025/MachineLearing-Mountaincar-Qlearning) | Reinforcement learning agent solving MountainCar | Python, Gymnasium |
 
 ## Currently
 - Building an XR classroom prototype in Unity
 - Deepening my skills in Kubernetes and cloud-native delivery
+
+## Languages
+Arabic (native) · French (fluent) · English (professional)
 
 ## Contact
 - Email: safa.jelassi@esprit.tn
