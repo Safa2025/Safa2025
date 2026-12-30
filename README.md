@@ -2,6 +2,8 @@
 
 **Software Engineering Student @ ESPRIT** | Full-Stack Developer (Spring Boot & Angular) | DevOps Enthusiast
 
+[**Portfolio**](https://safa2025.github.io) · [Email](mailto:safa.jelassi@esprit.tn)
+
 I build clean, well-tested web applications, from REST APIs and microservices to Angular front ends, and automate how they are delivered with CI/CD pipelines. I also have hands-on experience in network monitoring, XR prototyping and machine learning.
 
 ## Tech stack
@@ -33,6 +35,9 @@ I build clean, well-tested web applications, from REST APIs and microservices to
 ## Featured projects
 | Project | Description | Stack |
 |---|---|---|
+| [taskflow-api](https://github.com/Safa2025/taskflow-api) | Task management REST API with tests, coverage, Docker and CI | Spring Boot, JPA, GitHub Actions |
+| [taskflow-web](https://github.com/Safa2025/taskflow-web) | Kanban dashboard for TaskFlow API - [live demo](https://safa2025.github.io/taskflow-web/) | Angular 22, Signals, TypeScript |
+| [zabbix-monitoring-stack](https://github.com/Safa2025/zabbix-monitoring-stack) | Network monitoring stack with Grafana dashboards | Zabbix 7, PostgreSQL, Docker Compose |
 | [DevOps-AppGestionDesProjets](https://github.com/Safa2025/DevOps-AppGestionDesProjets) | Project management app with a full CI/CD pipeline | Spring Boot, Jenkins, Docker |
 | [timesheet](https://github.com/Safa2025/timesheet) | DevOps lab: build, quality checks and deployment | Java, Jenkins, SonarQube |
 | [autoloc](https://github.com/Safa2025/autoloc) | Car rental case study: JPA, JPQL, AOP, DTOs, test coverage | Spring Boot, JaCoCo |
@@ -46,4 +51,5 @@ I build clean, well-tested web applications, from REST APIs and microservices to
 Arabic (native) · French (fluent) · English (professional)
 
 ## Contact
+- Portfolio: https://safa2025.github.io
 - Email: safa.jelassi@esprit.tn
